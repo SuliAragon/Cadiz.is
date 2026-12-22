@@ -1,143 +1,55 @@
 {
-  "lastUpdated": "2026-07-01T10:40:31.490950Z",
+  "lastUpdated": "2026-12-22T17:29:31.652825+00:00",
   "events": [
     {
-      "id": "festival-gastronomico-cadiz-2027",
-      "slug": "festival-gastronomico-cadiz-2027",
+      "id": "navidades-del-mundo-2026",
+      "slug": "navidades-del-mundo-2026",
       "title": {
-        "es": "Festival Gastronómico de Cádiz 2027",
-        "en": "Cádiz Gastronomic Festival 2027"
+        "es": "Las Navidades del Mundo",
+        "en": "Christmas Around the World"
       },
       "description": {
-        "es": "Disfruta de un recorrido culinario por las delicias gaditanas con degustaciones, talleres y música en vivo.",
-        "en": "Enjoy a culinary journey through Cádiz's delights with tastings, workshops, and live music."
+        "es": "Pasaje navideño de 17:00 a 21:00. No abre los días 24, 25 y 31 de diciembre ni el 1 de enero. Invitaciones en la Casa de la Juventud el día hábil anterior, hasta cuatro por adulto y hasta completar aforo.",
+        "en": "Christmas walk-through, 17:00–21:00. Closed on 24, 25 and 31 December and 1 January. Collect invitations at the Casa de la Juventud on the previous working day; up to four per adult, subject to availability."
       },
       "locationName": {
-        "es": "Parque Genovés, Cádiz",
-        "en": "Genovés Park, Cádiz"
+        "es": "Baluarte de la Candelaria, Cádiz",
+        "en": "Baluarte de la Candelaria, Cádiz"
       },
-      "startDate": "2027-04-15",
-      "endDate": "2027-04-16",
+      "startDate": "2026-12-17",
+      "endDate": "2027-01-04",
+      "startTime": "17:00",
+      "category": "agenda",
+      "isFeatured": true,
+      "isAiGenerated": false,
+      "verified": true,
+      "sourceUrl": "https://institucional.cadiz.es/node/40274",
+      "organizer": "Ayuntamiento de Cádiz"
+    },
+    {
+      "id": "melkart-hercules-jesus-2026",
+      "slug": "melkart-hercules-jesus-2026",
+      "title": {
+        "es": "Melkart, Hércules y Jesús: visita guiada",
+        "en": "Melkart, Hercules and Jesus: guided visit"
+      },
+      "description": {
+        "es": "Recorrido por las colecciones arqueológicas y de pintura. Dura 60 minutos, es gratuito y tiene 25 plazas; requiere inscripción previa a través del programa oficial. Disponibilidad no confirmada.",
+        "en": "Explore the archaeology and painting collections. Free 60-minute visit with 25 places; advance registration via the official programme is required. Availability not confirmed."
+      },
+      "locationName": {
+        "es": "Museo de Cádiz",
+        "en": "Museum of Cádiz"
+      },
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
       "startTime": "12:00",
-      "category": "fiestas",
+      "category": "cultura",
       "isFeatured": false,
-      "image": "/images/events/festival-gastronomico-cadiz-2027.png",
-      "isAiGenerated": true
-    },
-    {
-      "id": "festival-gastronomico-cadiz-2027-0321",
-      "slug": "festival-gastronomico-cadiz-2027-0321",
-      "title": {
-        "es": "Festival Gastronómico de Cádiz 2027",
-        "en": "Gastronomic Festival of Cádiz 2027"
-      },
-      "description": {
-        "es": "Disfruta de la riqueza culinaria de Cádiz con degustaciones, talleres y actividades para toda la familia.",
-        "en": "Experience the culinary richness of Cádiz with tastings, workshops, and activities for the whole family."
-      },
-      "locationName": {
-        "es": "Parque Genovés, Cádiz",
-        "en": "Genovés Park, Cádiz"
-      },
-      "startDate": "2027-06-10",
-      "endDate": "2027-06-12",
-      "startTime": "12:00",
-      "category": "fiestas",
-      "isFeatured": false,
-      "image": "/images/events/festival-gastronomico-cadiz-2027.png",
-      "isAiGenerated": true
-    },
-    {
-      "id": "fiesta-del-vino-de-jerez-2027",
-      "slug": "fiesta-del-vino-de-jerez-2027",
-      "title": {
-        "es": "Fiesta del Vino de Jerez 2027",
-        "en": "Jerez Wine Festival 2027"
-      },
-      "description": {
-        "es": "Celebra la rica tradición vinícola de Jerez con catas, música en vivo y gastronomía local.",
-        "en": "Celebrate Jerez's rich wine tradition with tastings, live music, and local cuisine."
-      },
-      "locationName": {
-        "es": "Jerez de la Frontera, Cádiz",
-        "en": "Jerez de la Frontera, Cádiz"
-      },
-      "startDate": "2027-05-10",
-      "endDate": "2027-05-13",
-      "startTime": "11:00",
-      "category": "fiestas",
-      "isFeatured": false,
-      "image": "/images/events/fiesta-del-vino-de-jerez-2027.png",
-      "isAiGenerated": true
-    },
-    {
-      "id": "festival-del-marisco-cadiz-2027",
-      "slug": "festival-del-marisco-cadiz-2027",
-      "title": {
-        "es": "Festival del Marisco de Cádiz 2027",
-        "en": "Cádiz Seafood Festival 2027"
-      },
-      "description": {
-        "es": "Disfruta de lo mejor de la gastronomía marina con mariscos frescos y actividades culturales en un entorno único.",
-        "en": "Enjoy the best of seafood cuisine with fresh shellfish and cultural activities in a unique setting."
-      },
-      "locationName": {
-        "es": "Playa de la Victoria, Cádiz",
-        "en": "La Victoria Beach, Cádiz"
-      },
-      "startDate": "2027-06-15",
-      "endDate": "2027-06-18",
-      "startTime": "12:00",
-      "category": "fiestas",
-      "isFeatured": false,
-      "image": "/images/events/festival-del-marisco-cadiz-2027.png",
-      "isAiGenerated": true
-    },
-    {
-      "id": "festival-mediterraneo-2027",
-      "slug": "festival-mediterraneo-2027",
-      "title": {
-        "es": "Festival del Mediterráneo 2027",
-        "en": "Mediterranean Festival 2027"
-      },
-      "description": {
-        "es": "Celebra la cultura y gastronomía mediterránea en un festival vibrante junto al mar.",
-        "en": "Celebrate Mediterranean culture and cuisine at a vibrant seaside festival."
-      },
-      "locationName": {
-        "es": "Paseo Marítimo, Cádiz",
-        "en": "Seaside Promenade, Cádiz"
-      },
-      "startDate": "2027-06-10",
-      "endDate": "2027-06-15",
-      "startTime": "10:00",
-      "category": "fiestas",
-      "isFeatured": false,
-      "image": "/images/events/festival-mediterraneo-2027.png",
-      "isAiGenerated": true
-    },
-    {
-      "id": "feria-gatronomica-del-marisco-2027",
-      "slug": "feria-gatronomica-del-marisco-2027",
-      "title": {
-        "es": "Feria Gastronómica del Marisco 2027",
-        "en": "Seafood Gastronomy Fair 2027"
-      },
-      "description": {
-        "es": "Descubre la riqueza culinaria del mar en esta feria que celebra los mejores mariscos y productos del mar locales.",
-        "en": "Discover the culinary richness of the sea at this fair celebrating the finest seafood and local marine products."
-      },
-      "locationName": {
-        "es": "Recinto Ferial de Cádiz",
-        "en": "Cádiz Fairground"
-      },
-      "startDate": "2027-08-02",
-      "endDate": "2027-08-06",
-      "startTime": "12:00",
-      "category": "fiestas",
-      "isFeatured": false,
-      "image": "/images/events/feria-gatronomica-del-marisco-2027.png",
-      "isAiGenerated": true
+      "isAiGenerated": false,
+      "verified": true,
+      "sourceUrl": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/areas/cultura/museos-arte/programacion-actividades/paginas/programacion-navidad-2026.html",
+      "organizer": "Museo de Cádiz"
     }
   ]
 }

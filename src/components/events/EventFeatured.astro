@@ -14,6 +14,8 @@ interface Event {
   category: string;
   isFeatured?: boolean;
   image?: string;
+  sourceUrl?: string;
+  organizer?: string;
 }
 
 interface Props {
@@ -38,25 +40,13 @@ function formatDate(dateStr: string): string {
   );
 }
 
-function daysUntil(dateStr: string): number {
-  const now = new Date();
-  const target = new Date(dateStr + 'T12:00:00');
-  return Math.ceil((target.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
-}
-
-const days = daysUntil(event.startDate);
-const dateRange = event.endDate
+const dateRange = event.endDate && event.endDate !== event.startDate
   ? `${formatDate(event.startDate)} — ${formatDate(event.endDate)}`
   : formatDate(event.startDate);
-
-const countdownLabel = {
-  es: days <= 0 ? 'En curso' : days === 1 ? 'Mañana' : `En ${days} días`,
-  en: days <= 0 ? 'Ongoing' : days === 1 ? 'Tomorrow' : `In ${days} days`,
-  fr: days <= 0 ? 'En cours' : days === 1 ? 'Demain' : `Dans ${days} jours`,
-}[lang];
+const sourceLabel = lang === 'en' ? 'Official programme' : 'Programa oficial';
 ---
 
-<div class="event-featured">
+<div class:list={["event-featured", { "event-featured--no-image": !event.image }]}>
   {event.image && (
     <div class="event-featured__img">
       <img src={`${base}${event.image}`} alt={title} loading="lazy" />
@@ -66,9 +56,6 @@ const countdownLabel = {
   <div class="event-featured__body">
     <div class="event-featured__top">
       <Badge category={event.category} label={categoryLabel} />
-      <span class={`event-countdown${days <= 7 && days >= 0 ? ' event-countdown--urgent' : ''}`}>
-        {countdownLabel}
-      </span>
     </div>
     <h2 class="event-featured__title">{title}</h2>
     <div class="event-featured__meta">
@@ -81,5 +68,7 @@ const countdownLabel = {
       )}
     </div>
     <p class="event-featured__desc">{description}</p>
+    {event.organizer && <p class="event-source-organizer">{lang === 'en' ? 'Organiser' : 'Organiza'}: {event.organizer}</p>}
+    {event.sourceUrl && <a class="event-source" href={event.sourceUrl} rel="noopener noreferrer">{sourceLabel} ↗</a>}
   </div>
 </div>

@@ -1,28 +1,21 @@
 ---
-title: "Descubre Cádiz a través del arte con Onofre Conde y las letras de Quiñones"
+title: "La Ruta Quiñones de Cádiz ya tiene fecha y cartel para 2027"
 articleSlug: "descubre-cadiz-con-onofre-conde-y-quinones"
-excerpt: "Únete a Onofre Conde en una ruta única que fusiona arte y poesía en la mágica ciudad de Cádiz."
+excerpt: "La asociación que homenajea al escritor celebrará su 17.ª ruta el sábado 6 de marzo. Onofre Conde firma el cartel."
 category: "cultura"
 publishedAt: "2026-12-21T16:28:09Z"
 image: "/images/articles/descubre-cadiz-con-onofre-conde-y-quinones.png"
 author: "cadiz.is"
 lang: "es"
+sourceUrl: "https://www.diariodecadiz.es/cadiz/artista-onofre-conde-deletrea-quinones-cartel-ruta_0_2008789024.html"
+imageCredit: "Ilustración generada con IA; no es una fotografía del evento."
+imageAlt: "Ilustración editorial"
 ---
 
-El arte y la literatura son dos componentes esenciales de la vibrante cultura gaditana, y en esta ocasión, el destacado artista Onofre Conde ha preparado una experiencia inolvidable para todos los amantes de la cultura y el turismo. Con su nuevo cartel, dedicado a Fernando Quiñones, Conde nos invita a descubrir Cádiz desde una perspectiva única y enriquecedora.
+La Asociación de Amigos de Fernando Quiñones ha presentado el cartel de la 17.ª edición de la Ruta Quiñones en el Ayuntamiento de Cádiz. La jornada está prevista para el sábado 6 de marzo de 2027.
 
-En esta emocionante ruta, Onofre Conde revive las profundas palabras del renombrado escritor gaditano Fernando Quiñones, transformándolas en piezas visuales que resonarán en los corazones de los asistentes. La ruta promete ser un fascinante recorrido no solo por las calles de Cádiz, sino por su historia, sus rincones poéticos y su cultura efervescente.
+El artista Onofre Conde es el autor del cartel de este año. Para representar el apellido del escritor, se inspiró en una escultura situada junto a La Caleta, obra de Enrique Carbajal, conocido como Sebastián. Conde tomó la forma y el color rojo de la escultura para crear la Q del apellido.
 
-Para los que aún no conocen a Onofre Conde, es un destacado artista local cuyas obras reflejan la esencia de Cádiz, capturando la luz, el color y el alma de esta ciudad bañada por el sol andaluz. Conde ha sido reconocido por su capacidad para fusionar distintas disciplinas artísticas, así como por su habilidad única para conectar con las emociones de quienes observan sus creaciones.
+La ruta homenajea al escritor Fernando Quiñones y su vínculo con Cádiz. La organización corresponde a la asociación; el papel anunciado de Conde es el diseño del cartel. La información de la presentación no concreta el itinerario ni la hora de salida, por lo que conviene consultar los detalles cuando la organización publique su programa.
 
-La propuesta de esta ruta es un homenaje a Fernando Quiñones, un literato cuya obra inmortaliza la esencia de Cádiz. Quiñones, con su prosa y poesía, ha sido siempre un narrador de las costumbres, los sonidos y los matices de esta tierra. Su legado es una parte fundamental del patrimonio cultural gaditano, y qué mejor manera de celebrarlo que en esta innovadora iniciativa artística.
-
-Los interesados en participar de esta extraordinaria experiencia cultural tendrán la oportunidad de explorar lugares icónicos de Cádiz mientras descubren nuevas perspectivas a través del arte. La ruta incluye paradas estratégicas en el casco antiguo, donde las obras creadas por Conde encontrarán su lugar perfecto bajo la cálida luz mediterránea.
-
-Caminar por Cádiz conociendo más sobre sus ilustres personajes, mientras los poemas de Quiñones cobran vida ante nuestros ojos, es una experiencia que propicia una conexión más profunda con la ciudad. Además, es una oportunidad para los turistas de sumergirse en la esencia gaditana de una manera íntima y personal, un recorrido que seguro despertará inspiración y admiración.
-
-Cádiz es una ciudad impregnada de cultura, historia y creatividad, y eventos como este reafirman su posición como un destino imprescindible. La ruta de Onofre Conde, deleitando los sentidos y el espíritu con la poesía y el arte, es un recordatorio de la riqueza cultural que define a la ciudad.
-
-Esta jornada promete ser enriquecedora para visitantes y residentes por igual, ofreciendo un marco perfecto para disfrutar, aprender y, sobre todo, celebrar el arte en todas sus formas en una de las ciudades más encantadoras de España. La ruta es una invitación abierta a todos aquellos que deseen descubrir la magia de Cádiz a través de la fusión del arte visual y literario.
-
-¡No te pierdas esta oportunidad única de vivir Cádiz de una manera completamente nueva, en la compañía del talento de Onofre Conde y las palabras inmortales de Fernando Quiñones!
+- [Fuente original](https://www.diariodecadiz.es/cadiz/artista-onofre-conde-deletrea-quinones-cartel-ruta_0_2008789024.html)

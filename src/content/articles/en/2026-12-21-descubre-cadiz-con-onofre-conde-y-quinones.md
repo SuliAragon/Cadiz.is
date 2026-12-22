@@ -1,28 +1,21 @@
 ---
-title: "Discover Cádiz through Art with Onofre Conde and the Words of Quiñones"
+title: "Cádiz’s 2027 Quiñones Route has a date and a poster"
 articleSlug: "descubre-cadiz-con-onofre-conde-y-quinones"
-excerpt: "Explore Cádiz's vibrant culture through the art of Onofre Conde and the literary works of Fernando Quiñones in an unforgettable experience."
+excerpt: "The association honouring the writer will hold its 17th route on Saturday 6 March, with a poster by Onofre Conde."
 category: "cultura"
 publishedAt: "2026-12-21T16:28:09Z"
 image: "/images/articles/descubre-cadiz-con-onofre-conde-y-quinones.png"
 author: "cadiz.is"
 lang: "en"
+sourceUrl: "https://www.diariodecadiz.es/cadiz/artista-onofre-conde-deletrea-quinones-cartel-ruta_0_2008789024.html"
+imageCredit: "AI-generated illustration; not a photograph of the event."
+imageAlt: "Editorial illustration"
 ---
 
-Art and literature are essential components of Cádiz's vibrant culture, and this time, the renowned artist Onofre Conde has crafted an unforgettable experience for culture enthusiasts and tourists alike. With his new poster dedicated to Fernando Quiñones, Conde invites us to discover Cádiz from a unique and enriching perspective. 
+The Asociación de Amigos de Fernando Quiñones presented the poster for its 17th Quiñones Route at Cádiz City Hall. The event is scheduled for Saturday 6 March 2027.
 
-In this thrilling journey, Onofre Conde brings to life the profound words of Fernando Quiñones, a celebrated writer from Cádiz, transforming them into visual pieces that will echo in attendees' hearts. The tour promises to be a fascinating journey not only through the streets of Cádiz but also through its history, poetic corners, and effervescent culture. 
+Artist Onofre Conde designed the poster. To represent the writer’s surname, he drew inspiration from a sculpture near La Caleta by Enrique Carbajal, known as Sebastián. Conde used its shape and red colour to form the Q in Quiñones.
 
-For those unfamiliar with Onofre Conde, he is a distinguished local artist whose works capture the essence of Cádiz, reflecting the light, color, and soul of this sunlit Andalusian city. Conde has been recognized for his ability to blend different artistic disciplines and for his unique skill in connecting with the emotions of those who view his creations. 
+The route pays tribute to the writer Fernando Quiñones and his connection to Cádiz. The association organises the event; Conde’s announced role is poster design. The presentation did not specify the itinerary or start time, so readers should check the organiser’s programme once those details are published.
 
-This tour is a tribute to Fernando Quiñones, a literary figure whose work immortalizes the essence of Cádiz. With his prose and poetry, Quiñones has forever been a storyteller of the customs, sounds, and nuances of this land. His legacy is a fundamental part of Cádiz's cultural heritage, and what better way to celebrate it than through this innovative artistic initiative. 
-
-Participants in this extraordinary cultural experience will have the opportunity to explore iconic sites in Cádiz while discovering new perspectives through art. The route includes strategic stops in the old town, where Conde's works find their perfect place under the warm Mediterranean light. 
-
-Walking through Cádiz learning about its illustrious characters, as Quiñones' poems come to life before our eyes, is an experience that fosters a deeper connection with the city. Moreover, it's an opportunity for tourists to immerse themselves in the essence of Cádiz in an intimate and personal way, a journey sure to inspire admiration. 
-
-Cádiz is a city steeped in culture, history, and creativity, and events like this reaffirm its status as an essential destination. Onofre Conde's tour delights the senses and spirit with poetry and art, serving as a reminder of the cultural wealth that defines the city. 
-
-This day promises to be enriching for visitors and residents alike, providing the perfect framework to enjoy, learn, and, above all, celebrate art in all its forms in one of Spain's most charming cities. The tour is an open invitation to anyone wishing to discover the magic of Cádiz through the fusion of visual and literary art. 
-
-Don't miss this unique opportunity to experience Cádiz in a completely new way, in the company of Onofre Conde's talent and the immortal words of Fernando Quiñones!
+- [Original source](https://www.diariodecadiz.es/cadiz/artista-onofre-conde-deletrea-quinones-cartel-ruta_0_2008789024.html)

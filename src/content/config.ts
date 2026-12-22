@@ -12,6 +12,7 @@ const articles = defineCollection({
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     imageCredit: z.string().optional(),
+    sourceUrl: z.string().url().optional(),
     isAiGenerated: z.boolean().default(true),
     isFeatured: z.boolean().default(false),
     tags: z.array(z.string()).default([]),

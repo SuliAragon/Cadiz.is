@@ -795,3 +795,8 @@ a { color: inherit; text-decoration: none; }
 /* ─── ANIMATIONS ────────────────────────────────────────────────────────── */
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+/* Source-backed event cards can omit unverified imagery. */
+.event-featured--no-image { grid-template-columns: 1fr; min-height: auto; }
+.event-source-organizer { margin: 0; font-size: .85rem; }
+.event-source { display: inline-block; font-weight: 600; text-decoration: underline; }

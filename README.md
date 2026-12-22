@@ -180,3 +180,14 @@ Ver documentación en `Documentacion/`.
 | [07-deploy-github-pages.md](Documentacion/07-deploy-github-pages.md) | Deploy en GitHub Pages |
 | [10-github-actions.md](Documentacion/10-github-actions.md) | Workflow de deploy |
 | [11-migracion-desde-dinamica.md](Documentacion/11-migracion-desde-dinamica.md) | Migración desde WebBlogCadiz.is |
+
+
+## Publicación automática con fuentes
+
+El flujo diario no rellena días sin noticias. Busca un candidato, abre el texto de una fuente de la lista permitida y redacta en español e inglés solo los hechos disponibles. Una segunda revisión debe aprobar ambas versiones y devolver fragmentos de respaldo, que se contrastan con el texto descargado antes de publicar o generar una portada. Las fuentes fallidas, evidencias inexistentes, duplicados y resultados rechazados quedan en `src/data/bot_state.json` como `pendingReview` (máximo 20); nunca se incorporan a la colección pública de Astro ni se reintentan como contenido atrasado. Son borradores en el repositorio, no publicaciones del sitio; no almacenes información confidencial ahí.
+
+Los eventos solo se extraen de fuentes oficiales permitidas y deben contar con un organizador, fechas y lugar confirmados; la agenda de ambos idiomas muestra únicamente fichas verificadas y enlace al programa oficial. Las antiguas fichas no confirmadas se conservan como `legacyEventDrafts`. Las fechas se muestran de forma absoluta, sin una cuenta atrás que pueda caducar entre compilaciones.
+
+Este control automatizado reduce errores y no sustituye una revisión editorial humana. Si una fuente no permite comprobar una noticia, es preferible no publicar. Las portadas generadas se identifican como ilustraciones de IA.
+
+`npm test` comprueba la serialización y el filtro editorial con datos simulados sin usar claves ni generar imágenes.

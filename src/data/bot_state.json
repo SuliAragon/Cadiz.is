@@ -1,3 +1,149 @@
 {
-  "lastSection": "lugares"
+  "lastSection": "lugares",
+  "legacyEventDrafts": [
+    {
+      "id": "festival-gastronomico-cadiz-2027",
+      "slug": "festival-gastronomico-cadiz-2027",
+      "title": {
+        "es": "Festival Gastronómico de Cádiz 2027",
+        "en": "Cádiz Gastronomic Festival 2027"
+      },
+      "description": {
+        "es": "Disfruta de un recorrido culinario por las delicias gaditanas con degustaciones, talleres y música en vivo.",
+        "en": "Enjoy a culinary journey through Cádiz's delights with tastings, workshops, and live music."
+      },
+      "locationName": {
+        "es": "Parque Genovés, Cádiz",
+        "en": "Genovés Park, Cádiz"
+      },
+      "startDate": "2027-04-15",
+      "endDate": "2027-04-16",
+      "startTime": "12:00",
+      "category": "fiestas",
+      "isFeatured": false,
+      "image": "/images/events/festival-gastronomico-cadiz-2027.png",
+      "isAiGenerated": true,
+      "status": "pending_review"
+    },
+    {
+      "id": "festival-gastronomico-cadiz-2027-0321",
+      "slug": "festival-gastronomico-cadiz-2027-0321",
+      "title": {
+        "es": "Festival Gastronómico de Cádiz 2027",
+        "en": "Gastronomic Festival of Cádiz 2027"
+      },
+      "description": {
+        "es": "Disfruta de la riqueza culinaria de Cádiz con degustaciones, talleres y actividades para toda la familia.",
+        "en": "Experience the culinary richness of Cádiz with tastings, workshops, and activities for the whole family."
+      },
+      "locationName": {
+        "es": "Parque Genovés, Cádiz",
+        "en": "Genovés Park, Cádiz"
+      },
+      "startDate": "2027-06-10",
+      "endDate": "2027-06-12",
+      "startTime": "12:00",
+      "category": "fiestas",
+      "isFeatured": false,
+      "image": "/images/events/festival-gastronomico-cadiz-2027.png",
+      "isAiGenerated": true,
+      "status": "pending_review"
+    },
+    {
+      "id": "fiesta-del-vino-de-jerez-2027",
+      "slug": "fiesta-del-vino-de-jerez-2027",
+      "title": {
+        "es": "Fiesta del Vino de Jerez 2027",
+        "en": "Jerez Wine Festival 2027"
+      },
+      "description": {
+        "es": "Celebra la rica tradición vinícola de Jerez con catas, música en vivo y gastronomía local.",
+        "en": "Celebrate Jerez's rich wine tradition with tastings, live music, and local cuisine."
+      },
+      "locationName": {
+        "es": "Jerez de la Frontera, Cádiz",
+        "en": "Jerez de la Frontera, Cádiz"
+      },
+      "startDate": "2027-05-10",
+      "endDate": "2027-05-13",
+      "startTime": "11:00",
+      "category": "fiestas",
+      "isFeatured": false,
+      "image": "/images/events/fiesta-del-vino-de-jerez-2027.png",
+      "isAiGenerated": true,
+      "status": "pending_review"
+    },
+    {
+      "id": "festival-del-marisco-cadiz-2027",
+      "slug": "festival-del-marisco-cadiz-2027",
+      "title": {
+        "es": "Festival del Marisco de Cádiz 2027",
+        "en": "Cádiz Seafood Festival 2027"
+      },
+      "description": {
+        "es": "Disfruta de lo mejor de la gastronomía marina con mariscos frescos y actividades culturales en un entorno único.",
+        "en": "Enjoy the best of seafood cuisine with fresh shellfish and cultural activities in a unique setting."
+      },
+      "locationName": {
+        "es": "Playa de la Victoria, Cádiz",
+        "en": "La Victoria Beach, Cádiz"
+      },
+      "startDate": "2027-06-15",
+      "endDate": "2027-06-18",
+      "startTime": "12:00",
+      "category": "fiestas",
+      "isFeatured": false,
+      "image": "/images/events/festival-del-marisco-cadiz-2027.png",
+      "isAiGenerated": true,
+      "status": "pending_review"
+    },
+    {
+      "id": "festival-mediterraneo-2027",
+      "slug": "festival-mediterraneo-2027",
+      "title": {
+        "es": "Festival del Mediterráneo 2027",
+        "en": "Mediterranean Festival 2027"
+      },
+      "description": {
+        "es": "Celebra la cultura y gastronomía mediterránea en un festival vibrante junto al mar.",
+        "en": "Celebrate Mediterranean culture and cuisine at a vibrant seaside festival."
+      },
+      "locationName": {
+        "es": "Paseo Marítimo, Cádiz",
+        "en": "Seaside Promenade, Cádiz"
+      },
+      "startDate": "2027-06-10",
+      "endDate": "2027-06-15",
+      "startTime": "10:00",
+      "category": "fiestas",
+      "isFeatured": false,
+      "image": "/images/events/festival-mediterraneo-2027.png",
+      "isAiGenerated": true,
+      "status": "pending_review"
+    },
+    {
+      "id": "feria-gatronomica-del-marisco-2027",
+      "slug": "feria-gatronomica-del-marisco-2027",
+      "title": {
+        "es": "Feria Gastronómica del Marisco 2027",
+        "en": "Seafood Gastronomy Fair 2027"
+      },
+      "description": {
+        "es": "Descubre la riqueza culinaria del mar en esta feria que celebra los mejores mariscos y productos del mar locales.",
+        "en": "Discover the culinary richness of the sea at this fair celebrating the finest seafood and local marine products."
+      },
+      "locationName": {
+        "es": "Recinto Ferial de Cádiz",
+        "en": "Cádiz Fairground"
+      },
+      "startDate": "2027-08-02",
+      "endDate": "2027-08-06",
+      "startTime": "12:00",
+      "category": "fiestas",
+      "isFeatured": false,
+      "image": "/images/events/feria-gatronomica-del-marisco-2027.png",
+      "isAiGenerated": true,
+      "status": "pending_review"
+    }
+  ]
 }
