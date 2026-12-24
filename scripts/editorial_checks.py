@@ -23,15 +23,89 @@ def allowed_url(url, hosts=TRUSTED_HOSTS):
         return False
 
 
+def detail_url(url, hosts=TRUSTED_HOSTS):
+    """Only detail URLs, not newspaper sections or known official listings."""
+    if not allowed_url(url, hosts):
+        return False
+    parsed = urlsplit(url)
+    path = parsed.path.rstrip("/")
+    if parsed.hostname in NEWS_HOSTS:
+        return bool(re.fullmatch(r"/(?:[^/]+/)+[^/]+\.html", path, re.I))
+    return path.casefold() not in {"/eventos", "/eventos/all", "/agenda", "/noticias"}
+
+
 def source_ok(source, event=False):
-    return isinstance(source, dict) and allowed_url(source.get("url", ""), EVENT_HOSTS if event else TRUSTED_HOSTS) and isinstance(source.get("text"), str) and len(source["text"].strip()) >= 240
+    return isinstance(source, dict) and detail_url(source.get("url", ""), EVENT_HOSTS if event else TRUSTED_HOSTS) and isinstance(source.get("text"), str) and len(source["text"].strip()) >= 240
+
+
+# A dated static article is not a live box-office feed. The bot must not
+# publish ticket sales/availability: keep these for direct organizer review.
+TICKET_RE = re.compile(r"\b(?:entradas?|localidades|tickets?|admission)\b", re.I)
+SALES_RE = re.compile(r"\b(?:venta|vender|vend\w*|compr\w*|adquir\w*|adquisici[oó]n|taquilla|disponib\w*|agotad\w*|restant\w*|sobrant\w*|sale|sell\w*|sold|buy|purchas\w*|available|availability|remaining|box office|bacantix)\b", re.I)
+
+CLOCK_RE = re.compile(r"(?<![\d:])([01]?\d|2[0-3])(?:(?:[:.]([0-5]\d)\s*(a\.?m\.?|p\.?m\.?)?)|\s*(a\.?m\.?|p\.?m\.?|h(?:oras?)?\b))", re.I)
+
+
+def clock_times(text):
+    times = set()
+    for match in CLOCK_RE.finditer(text):
+        hour = int(match[1])
+        minute = int(match[2] or 0)
+        period = (match[3] or match[4] or "").lower().replace(".", "")
+        if period in {"am", "pm"}:
+            if not 1 <= hour <= 12:
+                continue
+            hour = hour % 12 + (12 if period == "pm" else 0)
+        times.add((hour, minute))
+    return times
+
+
+MONTHS = (
+    ("enero", "january"), ("febrero", "february"), ("marzo", "march"),
+    ("abril", "april"), ("mayo", "may"), ("junio", "june"), ("julio", "july"),
+    ("agosto", "august"), ("septiembre", "september"), ("octubre", "october"),
+    ("noviembre", "november"), ("diciembre", "december"),
+)
+MONTH_NUMBER = {name: i for i, pair in enumerate(MONTHS, 1) for name in pair}
+MONTH_RE = "|".join(MONTH_NUMBER)
+DAY_MONTH_RE = re.compile(rf"\b([0-3]?\d)(?:st|nd|rd|th)?\s+(?:de\s+)?({MONTH_RE})\b", re.I)
+MONTH_DAY_RE = re.compile(rf"\b({MONTH_RE})\s+([0-3]?\d)(?:st|nd|rd|th)?\b", re.I)
+
+
+def day_months(text):
+    return ({(int(d), MONTH_NUMBER[m.casefold()]) for d, m in DAY_MONTH_RE.findall(text)}
+            | {(int(d), MONTH_NUMBER[m.casefold()]) for m, d in MONTH_DAY_RE.findall(text)})
+
+
+def article_units(article):
+    """Require evidence for each field/paragraph in each language."""
+    units = []
+    for lang in ("es", "en"):
+        for key in ("title", "excerpt"):
+            units.append({"id": f"{lang}.{key}", "text": article[lang][key]})
+        for i, para in enumerate(re.split(r"\n\s*\n", article[lang]["body"].strip())):
+            if para.strip():
+                units.append({"id": f"{lang}.body.{i}", "text": para.strip()})
+    return units
+
+
+def material_claims_ok(article, source):
+    text = " ".join(u["text"] for u in article_units(article))
+    # Do not let a review's approval override transactional uncertainty.
+    if TICKET_RE.search(text) and SALES_RE.search(text):
+        return False
+    # Compare clock times to the actual story body, not publication metadata.
+    body = source.get("body", source["text"])
+    return (clock_times(text) <= clock_times(body)
+            and day_months(text) <= day_months(body))
+
 
 
 def valid_text(value):
     return isinstance(value, str) and bool(value.strip()) and not PLACEHOLDER_RE.search(value)
 
 
-def approved_review(review, source):
+def approved_review(review, source, units=None):
     """The reviewer must supply literal, locally checked source excerpts.
     The review is a safeguard, not evidence of human fact-checking."""
     if not source_ok(source) or not isinstance(review, dict) or review.get("approved") is not True:
@@ -39,8 +113,25 @@ def approved_review(review, source):
     quotes = review.get("evidence")
     if not isinstance(quotes, list) or not quotes:
         return False
-    body = normalized(source["text"])
-    return all(isinstance(q, str) and len(normalized(q)) >= 15 and normalized(q) in body for q in quotes)
+    body = normalized(source.get("body", source["text"]))
+    def literal(q):
+        return isinstance(q, str) and len(normalized(q)) >= 15 and normalized(q) in body
+    if not all(literal(q) for q in quotes):
+        return False
+    if units is None:
+        return True
+    coverage = review.get("coverage")
+    if not isinstance(coverage, list):
+        return False
+    by_id = {}
+    for entry in coverage:
+        if not isinstance(entry, dict) or not isinstance(entry.get("id"), str) or entry["id"] in by_id:
+            return False
+        evidence = entry.get("evidence")
+        if entry.get("supported") is not True or not isinstance(evidence, list) or not evidence or not all(literal(q) for q in evidence):
+            return False
+        by_id[entry["id"]] = evidence
+    return set(by_id) == {unit["id"] for unit in units}
 
 
 def valid_body(value):
@@ -55,7 +146,8 @@ def valid_article(article, source):
             all(isinstance(article.get(lang), dict) and
                 all(valid_text(article[lang].get(k)) for k in ("title", "excerpt")) and
                 valid_body(article[lang].get("body"))
-                for lang in ("es", "en")))
+                for lang in ("es", "en")) and
+            material_claims_ok(article, source))
 
 
 def valid_event(event, source, today):

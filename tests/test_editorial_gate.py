@@ -5,7 +5,7 @@ import tempfile
 import types
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import patch, Mock
 
 # CI runs npm test before installing the external Python service clients.
 for name in ("requests", "bs4", "openai", "fal_client"):
@@ -14,7 +14,7 @@ sys.modules["bs4"].BeautifulSoup = object
 sys.modules["openai"].OpenAI = object
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import generate_content as bot
-from editorial_checks import approved_review, valid_article, valid_event, duplicate_event
+from editorial_checks import approved_review, valid_article, valid_event, duplicate_event, article_units, detail_url
 
 TODAY = datetime.date(2026, 12, 22)
 SOURCE = {"title": "Premios de Benalup", "url": "https://www.diariodecadiz.es/cadiz/premios-benalup.html",
@@ -40,6 +40,86 @@ class EditorialGate(unittest.TestCase):
         self.assertFalse(approved_review({"approved":True,"evidence":["Restaurante XYZ ganó el premio"]}, SOURCE))
         self.assertFalse(approved_review({"approved":False,"evidence":["Restaurante Tato ganó el premio"]}, SOURCE))
         self.assertTrue(approved_review({"approved":True,"evidence":["Restaurante Tato ganó el premio"]}, SOURCE))
+
+    def test_detail_redirect_and_listing_canonical_rejected(self):
+        article_url = SOURCE["url"]
+        listing = "https://www.diariodecadiz.es/diario_del_carnaval/"
+        self.assertFalse(detail_url(listing))
+        self.assertFalse(valid_article(ARTICLE, dict(SOURCE, url=listing)))
+        soup = Mock()
+        with patch.object(bot, "get_html", return_value=(listing, soup)):
+            self.assertIsNone(bot.read_source(SOURCE["title"], article_url, bot.NEWS_HOSTS))
+        soup.find.return_value = {"href": listing}
+        with patch.object(bot, "get_html", return_value=(article_url, soup)):
+            self.assertIsNone(bot.read_source(SOURCE["title"], article_url, bot.NEWS_HOSTS))
+        # A different article's canonical is not safe either.
+        soup.find.return_value = {"href": "https://www.diariodecadiz.es/cadiz/otro.html"}
+        with patch.object(bot, "get_html", return_value=(article_url, soup)):
+            self.assertIsNone(bot.read_source(SOURCE["title"], article_url, bot.NEWS_HOSTS))
+
+    def test_news_requires_dated_article_and_identified_body(self):
+        article_url = SOURCE["url"]
+        soup = Mock()
+        heading, root = Mock(), Mock()
+        heading.get_text.return_value = SOURCE["title"]
+        root.find_all.return_value = [Mock(), Mock()]
+        root.select.return_value = []
+        root.get_text.return_value = SOURCE["text"]
+        def find(tag, **kw):
+            if tag == "link": return {"href": article_url}
+            if tag == "h1": return heading
+            if kw.get("property") == "og:type": return {"content": "article"}
+            if kw.get("property") == "article:published_time": return {"content": "2026-12-22T12:00:00+01:00"}
+        soup.find.side_effect = find
+        soup.select_one.return_value = root
+        with patch.object(bot, "get_html", return_value=(article_url+"?tracking=foo", soup)), patch.object(bot, "local_today", return_value=TODAY):
+            result = bot.read_source(SOURCE["title"], article_url, bot.NEWS_HOSTS)
+            self.assertEqual(result["url"], article_url)
+            self.assertEqual(result["body"], SOURCE["text"])
+            soup.select_one.return_value = None
+            self.assertIsNone(bot.read_source(SOURCE["title"], article_url, bot.NEWS_HOSTS))
+            soup.select_one.return_value = root
+            soup.find.side_effect = lambda tag, **kw: None if kw.get("property") == "article:published_time" else find(tag, **kw)
+            self.assertIsNone(bot.read_source(SOURCE["title"], article_url, bot.NEWS_HOSTS))
+
+    def test_coverage_requires_every_bilingual_unit(self):
+        units = article_units(ARTICLE)
+        quote = "Restaurante Tato ganó el premio a la tapa más elaborada."
+        review = {"approved": True, "evidence":[quote]}
+        self.assertFalse(approved_review(review, SOURCE, units))
+        review["coverage"] = [{"id": u["id"], "supported":True, "evidence":[quote]} for u in units]
+        self.assertTrue(approved_review(review, SOURCE, units))
+        self.assertFalse(approved_review(dict(review, coverage=review["coverage"][:-1]), SOURCE, units))
+        review["coverage"][-1]["supported"] = False
+        self.assertFalse(approved_review(review, SOURCE, units))
+
+    def test_conditional_ticket_claim_cannot_reach_image_or_article(self):
+        source = dict(SOURCE, text=SOURCE["text"]+" Si quedan entradas después de la cola se venderán por Internet.")
+        draft = dict(ARTICLE, es=dict(ARTICLE["es"], body="Las entradas estarán disponibles a partir de las 20 horas."),
+                     en=dict(ARTICLE["en"], body="Tickets will be available starting at 8 PM."))
+        self.assertFalse(valid_article(draft, source))
+        # Even with no fabricated hour, a static source cannot guarantee stock.
+        self.assertFalse(valid_article(dict(draft, es=dict(ARTICLE["es"], body="Las entradas restantes estarán a la venta."),
+                                            en=dict(ARTICLE["en"], body="Remaining tickets will be sold online.")), source))
+        with patch.object(bot,"clean_expired_events"), patch.object(bot,"next_section",return_value="fiestas"), \
+             patch.object(bot,"fetch_news",return_value=source), patch.object(bot,"generate_article",return_value=draft), \
+             patch.object(bot,"review_content",return_value=True), patch.object(bot,"generate_image") as img, \
+             patch.object(bot,"write_markdown") as write, patch.object(bot,"hold_draft") as hold, tempfile.TemporaryDirectory() as d:
+            with patch.object(bot,"IMAGES_DIR",Path(d)/"images"),patch.object(bot,"EVENTS_IMAGES_DIR",Path(d)/"events"):
+                bot.main()
+        hold.assert_called_once(); img.assert_not_called(); write.assert_not_called()
+
+    def test_clock_and_date_claims_require_source_body(self):
+        source = dict(SOURCE, text=SOURCE["text"]+" Publicado a las 20:00.", body=SOURCE["text"]+" La visita empieza a las 17:00.")
+        bad = dict(ARTICLE, es=dict(ARTICLE["es"], body="El encuentro comienza a las 20 horas."),
+                   en=dict(ARTICLE["en"], body="The meeting starts at 8 PM."))
+        self.assertFalse(valid_article(bad,source))
+        good = dict(ARTICLE, es=dict(ARTICLE["es"], body="La visita comienza a las 17:00."),
+                    en=dict(ARTICLE["en"], body="The visit starts at 5 PM."))
+        self.assertTrue(valid_article(good,source))
+        wrong_date = dict(ARTICLE, es=dict(ARTICLE["es"], body="La visita es el 30 de diciembre."),
+                          en=dict(ARTICLE["en"], body="The visit is on December 30."))
+        self.assertFalse(valid_article(wrong_date,source))
 
     def test_events_require_official_source_and_dates(self):
         self.assertFalse(valid_event(EVENT, SOURCE, TODAY))
