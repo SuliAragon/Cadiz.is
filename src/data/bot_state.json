@@ -1,5 +1,5 @@
 {
-  "lastSection": "turismo",
+  "lastSection": "gastronomia",
   "legacyEventDrafts": [
     {
       "id": "festival-gastronomico-cadiz-2027",
@@ -144,6 +144,16 @@
       "image": "/images/events/feria-gatronomica-del-marisco-2027.png",
       "isAiGenerated": true,
       "status": "pending_review"
+    }
+  ],
+  "pendingReview": [
+    {
+      "status": "pending_review",
+      "date": "2026-12-25",
+      "section": "gastronomia",
+      "title": null,
+      "sourceUrl": null,
+      "reason": "Fuente completa no disponible"
     }
   ]
 }
