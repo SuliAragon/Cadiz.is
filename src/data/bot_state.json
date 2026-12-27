@@ -1,5 +1,5 @@
 {
-  "lastSection": "cultura",
+  "lastSection": "agenda",
   "legacyEventDrafts": [
     {
       "id": "festival-gastronomico-cadiz-2027",
@@ -159,6 +159,14 @@
       "status": "pending_review",
       "date": "2026-12-26",
       "section": "cultura",
+      "title": null,
+      "sourceUrl": null,
+      "reason": "Fuente completa no disponible"
+    },
+    {
+      "status": "pending_review",
+      "date": "2026-12-27",
+      "section": "agenda",
       "title": null,
       "sourceUrl": null,
       "reason": "Fuente completa no disponible"
