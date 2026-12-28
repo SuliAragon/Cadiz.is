@@ -1,5 +1,5 @@
 {
-  "lastSection": "agenda",
+  "lastSection": "lugares",
   "legacyEventDrafts": [
     {
       "id": "festival-gastronomico-cadiz-2027",
@@ -170,6 +170,17 @@
       "title": null,
       "sourceUrl": null,
       "reason": "Fuente completa no disponible"
+    },
+    {
+      "status": "pending_review",
+      "date": "2026-12-28",
+      "section": "lugares",
+      "title": "Un informe europeo sitúa al Golfo de Cádiz en el epicentro de un \"tsunami de cocaína\" hacia Europa",
+      "sourceUrl": "https://www.diariodecadiz.es/noticias-provincia-cadiz/informe-europeo-situa-golfo-cadiz-epicentro-tsunami-cocaina_0_2008830495.html",
+      "reason": "Noticia sin evidencia suficiente o revisión negativa",
+      "draft": {
+        "insufficient": true
+      }
     }
   ]
 }

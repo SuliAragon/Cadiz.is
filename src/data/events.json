@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T17:29:31.652825+00:00",
+  "lastUpdated": "2026-12-28T17:23:59.044653Z",
   "events": [
     {
       "id": "navidades-del-mundo-2026",
@@ -25,31 +25,6 @@
       "verified": true,
       "sourceUrl": "https://institucional.cadiz.es/node/40274",
       "organizer": "Ayuntamiento de Cádiz"
-    },
-    {
-      "id": "melkart-hercules-jesus-2026",
-      "slug": "melkart-hercules-jesus-2026",
-      "title": {
-        "es": "Melkart, Hércules y Jesús: visita guiada",
-        "en": "Melkart, Hercules and Jesus: guided visit"
-      },
-      "description": {
-        "es": "Recorrido por las colecciones arqueológicas y de pintura. Dura 60 minutos, es gratuito y tiene 25 plazas; requiere inscripción previa a través del programa oficial. Disponibilidad no confirmada.",
-        "en": "Explore the archaeology and painting collections. Free 60-minute visit with 25 places; advance registration via the official programme is required. Availability not confirmed."
-      },
-      "locationName": {
-        "es": "Museo de Cádiz",
-        "en": "Museum of Cádiz"
-      },
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "startTime": "12:00",
-      "category": "cultura",
-      "isFeatured": false,
-      "isAiGenerated": false,
-      "verified": true,
-      "sourceUrl": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/areas/cultura/museos-arte/programacion-actividades/paginas/programacion-navidad-2026.html",
-      "organizer": "Museo de Cádiz"
     }
   ]
 }
