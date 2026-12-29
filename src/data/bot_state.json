@@ -1,5 +1,5 @@
 {
-  "lastSection": "lugares",
+  "lastSection": "fiestas",
   "legacyEventDrafts": [
     {
       "id": "festival-gastronomico-cadiz-2027",
@@ -180,6 +180,32 @@
       "reason": "Noticia sin evidencia suficiente o revisión negativa",
       "draft": {
         "insufficient": true
+      }
+    },
+    {
+      "status": "pending_review",
+      "date": "2026-12-29",
+      "section": "fiestas",
+      "title": "El cartel de la Semana Santa de San Fernando se presentará el próximo 15 de enero",
+      "sourceUrl": "https://www.diariodecadiz.es/sanfernando/cartel-semana-santa-san-fernando_0_2008840215.html",
+      "reason": "Noticia sin evidencia suficiente o revisión negativa",
+      "draft": {
+        "slug": "presentacion-cartel-semana-santa-san-fernando-2027",
+        "image_prompt": "Abstract editorial illustration of a religious event poster presentation in a congress center",
+        "es": {
+          "title": "Presentación del cartel de la Semana Santa de San Fernando 2027",
+          "excerpt": "El cartel de la Semana Santa de San Fernando 2027 se presentará el 15 de enero en el centro de congresos Cortes de la Real Isla de León.",
+          "body": "El próximo 15 de enero a las 20.00 horas se presentará el cartel de la Semana Santa de San Fernando 2027 en el centro de congresos Cortes de la Real Isla de León. Este evento, organizado por el Consejo de Hermandades y Cofradías de la localidad, marca el inicio de las actividades cofrades del año. El cartel es obra del fotógrafo Miguel Ángel Fernández Cosme, conocido como Harry Callahan, y será presentado por Francisco M. Hernández Rodríguez. La entrada es libre, aunque se recomienda llegar con antelación debido a la alta demanda de asistencia."
+        },
+        "en": {
+          "title": "Presentation of the 2027 San Fernando Holy Week Poster",
+          "excerpt": "The 2027 San Fernando Holy Week poster will be unveiled on January 15 at the Cortes de la Real Isla de León congress center.",
+          "body": "On January 15 at 8:00 PM, the 2027 San Fernando Holy Week poster will be unveiled at the Cortes de la Real Isla de León congress center. This event, organized by the local Council of Brotherhoods and Fraternities, marks the beginning of the year's religious activities. The poster is the work of photographer Miguel Ángel Fernández Cosme, known as Harry Callahan, and will be presented by Francisco M. Hernández Rodríguez. Admission is free, but early arrival is recommended due to high attendance demand."
+        },
+        "section": "fiestas",
+        "date": "2026-12-29",
+        "publishedAt": "2026-12-29T15:32:05Z",
+        "sourceUrl": "https://www.diariodecadiz.es/sanfernando/cartel-semana-santa-san-fernando_0_2008840215.html"
       }
     }
   ]
