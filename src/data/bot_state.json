@@ -1,5 +1,5 @@
 {
-  "lastSection": "fiestas",
+  "lastSection": "turismo",
   "legacyEventDrafts": [
     {
       "id": "festival-gastronomico-cadiz-2027",
@@ -206,6 +206,32 @@
         "date": "2026-12-29",
         "publishedAt": "2026-12-29T15:32:05Z",
         "sourceUrl": "https://www.diariodecadiz.es/sanfernando/cartel-semana-santa-san-fernando_0_2008840215.html"
+      }
+    },
+    {
+      "status": "pending_review",
+      "date": "2026-12-30",
+      "section": "turismo",
+      "title": "El alcalde de Cádiz visita las obras del cementerio de los ingleses",
+      "sourceUrl": "https://www.diariodecadiz.es/cadiz/alcalde-cadiz-visita-obras-cementerio-ingleses_0_2008846395.html",
+      "reason": "Noticia sin evidencia suficiente o revisión negativa",
+      "draft": {
+        "slug": "reforma-del-cementerio-de-los-ingleses-en-cadiz",
+        "image_prompt": "English description of an abstract editorial illustration, not a photograph of the actual event",
+        "es": {
+          "title": "Reforma del cementerio de los ingleses en Cádiz",
+          "excerpt": "El alcalde de Cádiz supervisa las obras de transformación del antiguo cementerio de los ingleses en un parque moderno y accesible.",
+          "body": "El alcalde de Cádiz, Bruno García, junto a otros representantes municipales, ha visitado las obras de reforma del antiguo cementerio de los ingleses. El proyecto, con un presupuesto de 487.025 euros y un plazo de ejecución de cinco meses, está a cargo de la empresa Valdonaire Soluciones Técnicas SL.\n\nLas obras incluyen la creación de un parque infantil de 526 metros cuadrados con temática de jungla, que contará con un multijuego, carrusel inclusivo, columpio y otros elementos adaptados para niños con diversidad funcional. Además, se instalará una zona biosaludable de 114 metros cuadrados para fomentar la actividad física al aire libre.\n\nEl recinto estará rodeado por un vallado perimetral y contará con un nuevo sistema de riego y alumbrado público mejorado. Estas mejoras buscan transformar el espacio en un área moderna, segura y accesible."
+        },
+        "en": {
+          "title": "Renovation of the English Cemetery in Cádiz",
+          "excerpt": "The mayor of Cádiz oversees the transformation of the old English cemetery into a modern and accessible park.",
+          "body": "The mayor of Cádiz, Bruno García, along with other municipal representatives, visited the renovation works at the old English cemetery. The project, with a budget of 487,025 euros and a five-month execution period, is being carried out by Valdonaire Soluciones Técnicas SL.\n\nThe works include the creation of a 526-square-meter jungle-themed playground featuring a multi-play structure, inclusive carousel, swing, and other elements adapted for children with functional diversity. Additionally, a 114-square-meter biosaludable area will be installed to promote outdoor physical activity.\n\nThe site will be enclosed by a perimeter fence and will feature a new irrigation system and improved public lighting. These enhancements aim to transform the space into a modern, safe, and accessible area."
+        },
+        "section": "turismo",
+        "date": "2026-12-30",
+        "publishedAt": "2026-12-30T14:48:57Z",
+        "sourceUrl": "https://www.diariodecadiz.es/cadiz/alcalde-cadiz-visita-obras-cementerio-ingleses_0_2008846395.html"
       }
     }
   ]
