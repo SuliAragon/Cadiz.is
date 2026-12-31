@@ -1,5 +1,5 @@
 {
-  "lastSection": "turismo",
+  "lastSection": "gastronomia",
   "legacyEventDrafts": [
     {
       "id": "festival-gastronomico-cadiz-2027",
@@ -233,6 +233,14 @@
         "publishedAt": "2026-12-30T14:48:57Z",
         "sourceUrl": "https://www.diariodecadiz.es/cadiz/alcalde-cadiz-visita-obras-cementerio-ingleses_0_2008846395.html"
       }
+    },
+    {
+      "status": "pending_review",
+      "date": "2026-12-31",
+      "section": "gastronomia",
+      "title": null,
+      "sourceUrl": null,
+      "reason": "Fuente completa no disponible"
     }
   ]
 }
