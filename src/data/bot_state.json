@@ -1,5 +1,5 @@
 {
-  "lastSection": "gastronomia",
+  "lastSection": "cultura",
   "legacyEventDrafts": [
     {
       "id": "festival-gastronomico-cadiz-2027",
@@ -241,6 +241,32 @@
       "title": null,
       "sourceUrl": null,
       "reason": "Fuente completa no disponible"
+    },
+    {
+      "status": "pending_review",
+      "date": "2027-01-01",
+      "section": "cultura",
+      "title": "El Consejo de Hermandades reparte 6.675 euros entre varias entidades benéficas de San Fernando con la campaña 'Juntos Sumamos'",
+      "sourceUrl": "https://www.diariodecadiz.es/sanfernando/consejo-hermandades-san-fernando-campana-juntos-sumamos_0_2008855443.html",
+      "reason": "Noticia sin evidencia suficiente o revisión negativa",
+      "draft": {
+        "slug": "consejo-hermandades-san-fernando-donaciones",
+        "image_prompt": "Abstract editorial illustration of a charity event with community participation",
+        "es": {
+          "title": "El Consejo de Hermandades de San Fernando reparte 6.675 euros entre entidades benéficas",
+          "excerpt": "La campaña 'Juntos Sumamos' del Consejo de Hermandades de San Fernando ha distribuido 6.675 euros entre cinco entidades benéficas locales.",
+          "body": "El Consejo Local de Hermandades y Cofradías de San Fernando ha entregado un total de 6.675,90 euros a cinco entidades benéficas de la ciudad como parte de la campaña solidaria 'Juntos Sumamos' de 2026. Las donaciones provienen de aportaciones de las hermandades y cofradías locales y de la recaudación de la XII Feria de Cortadores de Jamón Solidario, celebrada el 8 de diciembre en el centro comercial Bahía Sur. Las entidades beneficiarias son la Asociación Reyes Magos, Cáritas Parroquial, Afanas, el comedor El Pan Nuestro y la Conferencia Juan XXIII de San Vicente de Paúl. El Consejo agradece la generosidad de todos los participantes y colaboradores en esta iniciativa solidaria."
+        },
+        "en": {
+          "title": "San Fernando's Brotherhood Council distributes 6,675 euros to charitable entities",
+          "excerpt": "The 'Juntos Sumamos' campaign by San Fernando's Brotherhood Council has distributed 6,675 euros among five local charitable entities.",
+          "body": "The Local Council of Brotherhoods and Fraternities of San Fernando has distributed a total of 6,675.90 euros to five charitable entities in the city as part of the 2026 'Juntos Sumamos' solidarity campaign. The donations were made possible through contributions from local brotherhoods and fraternities and the proceeds from the 12th Solidarity Ham Cutters Fair, held on December 8 at the Bahía Sur shopping center. The beneficiary entities are the Reyes Magos Association, Cáritas Parroquial, Afanas, El Pan Nuestro soup kitchen, and the Juan XXIII Conference of San Vicente de Paúl. The Council expresses gratitude for the generosity of all participants and collaborators in this charitable initiative."
+        },
+        "section": "cultura",
+        "date": "2027-01-01",
+        "publishedAt": "2027-01-01T15:29:28Z",
+        "sourceUrl": "https://www.diariodecadiz.es/sanfernando/consejo-hermandades-san-fernando-campana-juntos-sumamos_0_2008855443.html"
+      }
     }
   ]
 }
