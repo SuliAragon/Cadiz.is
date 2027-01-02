@@ -1,5 +1,5 @@
 {
-  "lastSection": "cultura",
+  "lastSection": "agenda",
   "legacyEventDrafts": [
     {
       "id": "festival-gastronomico-cadiz-2027",
@@ -267,6 +267,14 @@
         "publishedAt": "2027-01-01T15:29:28Z",
         "sourceUrl": "https://www.diariodecadiz.es/sanfernando/consejo-hermandades-san-fernando-campana-juntos-sumamos_0_2008855443.html"
       }
+    },
+    {
+      "status": "pending_review",
+      "date": "2027-01-02",
+      "section": "agenda",
+      "title": null,
+      "sourceUrl": null,
+      "reason": "Fuente completa no disponible"
     }
   ]
 }
